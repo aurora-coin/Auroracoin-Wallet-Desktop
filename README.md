@@ -29,7 +29,7 @@ Verify your download before you run it — every character must match. Windows: 
 
 | File | SHA-256 |
 |---|---|
-| [aurora-wallet-v2026.08.1.0.exe](https://github.com/aurora-coin/Auroracoin-Wallet-Desktop/releases/download/2026.08.1.0/aurora-wallet-v2026.08.1.0.exe) | `f0dcf0c83232c975e0c9e56bc6f8f03c09a24cb48c7825012bcdcdba7c180d6f` |
+| [aurora-wallet-v2026.08.1.0.exe](https://github.com/aurora-coin/Auroracoin-Wallet-Desktop/releases/download/2026.08.1.0/aurora-wallet-v2026.08.1.0.exe) | `f9fdc62a9566b61a1dae689b5aaa1a2df3fcb3e0270a5d2d4bd32e937b924049` |
 | [aurora-wallet-v2026.08.1.0.dmg](https://github.com/aurora-coin/Auroracoin-Wallet-Desktop/releases/download/2026.08.1.0/aurora-wallet-v2026.08.1.0.dmg) | `2c0fd3f9a9c7ff4df8d10621be1b9284262b4a32109887768c259bc3fb5699f9` |
 | [aurora-wallet-v2026.08.1.0.zip](https://github.com/aurora-coin/Auroracoin-Wallet-Desktop/releases/download/2026.08.1.0/aurora-wallet-v2026.08.1.0.zip) | `fcf7350d8f38256031aa2060bded8898f71cae2cd9613d19fdc0c3e37267717a` |
 <!-- SHA256:END -->
