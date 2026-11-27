@@ -52,7 +52,7 @@ Recover older holdings with [import a wallet.dat](https://github.com/aurora-coin
 
 Move a whole machine with [recovery phrase restore](https://github.com/aurora-coin/aurora-wallet-docs/blob/HEAD/docs/25-recovery-phrase-bip39.md), or leave the old client behind with [migrate from Auroracoin Core](https://github.com/aurora-coin/aurora-wallet-docs/blob/HEAD/docs/27-migrate-from-auroracoin-core.md).
 
-## Common problems and quick fixes
+## Common problems and quick fixes.
 
 A wallet that sits at the same percentage is a connection or database problem, not a balance problem; [wallet not syncing](https://github.com/aurora-coin/aurora-wallet-docs/blob/HEAD/docs/11-wallet-not-syncing.md) covers the order of fixes.
 
